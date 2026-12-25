@@ -71,6 +71,6 @@ int main()
     cout << "Enter your salary: ";
     cin >> salary;
     salary += 5000;
-    cout << "Ater increasing the salary: " << salary;
+    cout << "After increasing the salary: " << salary;
     return 0;
 }
